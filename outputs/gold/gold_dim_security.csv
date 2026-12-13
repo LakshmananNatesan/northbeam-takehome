@@ -1,0 +1,7 @@
+symbol,currency,asset_class
+NBCASH,CAD,cash
+NBGL,CAD,global equity
+NBUSB,USD,us bonds
+NBEQ,CAD,equity
+NBUS,USD,us equity
+NBBD,CAD,bonds

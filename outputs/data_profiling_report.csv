@@ -1,0 +1,49 @@
+table,column,rows,nulls,distinct,example,kind,invalid,min,max
+accounts,account_number,133,0,129,NB-1823-NR,text,0,,
+accounts,client_id,133,0,108,CL-10019,text,0,,
+accounts,ownership,133,0,2,Primary,text,0,,
+accounts,account_type,133,0,5,Non-Registered,text,0,,
+accounts,currency,133,0,2,CAD,text,0,,
+accounts,open_date,133,0,121,2018-01-31,date,0,2018-01-31 00:00:00,2026-03-30 00:00:00
+accounts,status,133,0,2,Open,text,0,,
+accounts,close_date,133,107,17,2026-03-13,date,0,2026-02-24 00:00:00,2026-03-28 00:00:00
+advisor_history,client_id,44,0,32,CL-10000,text,0,,
+advisor_history,advisor_id,44,0,7,A-162,text,0,,
+advisor_history,advisor_name,44,0,7,Farid Ostrowski,text,0,,
+advisor_history,effective_from,44,0,38,2022-02-07,date,0,2018-01-13 00:00:00,2026-03-29 00:00:00
+advisor_history,effective_to,44,32,6,2026-02-13,date,0,2020-06-10 00:00:00,2026-02-13 00:00:00
+clients,client_id,112,0,112,CL-10000,text,0,,
+clients,full_name,112,0,105,Hana Wilson,text,0,,
+clients,email,112,0,112,hana.wilson383@gmail.com,text,0,,
+clients,address_line1,112,0,98,719 Beacon St,text,0,,
+clients,postal_code,112,0,83,V6B 2K4,text,0,,
+clients,province_state,112,0,11,BC,text,0,,
+clients,country,112,0,2,CA,text,0,,
+clients,signup_date,112,0,102,2022-02-07,date,0,2018-01-13 00:00:00,2026-03-29 00:00:00
+clients,service_tier,112,0,2,Advisor-led,text,0,,
+clients,referral_code,112,82,11,FRIEND-3375,text,0,,
+fx_rates,rate_date,6,0,6,2025-10-31,date,0,2025-10-31 00:00:00,2026-03-31 00:00:00
+fx_rates,currency_pair,6,0,1,USD/CAD,text,0,,
+fx_rates,rate,6,0,6,1.3768,numeric,0,1.3768,1.3988
+leadership_kpis,metric,24,0,4,Gross new money,text,0,,
+leadership_kpis,period,24,0,12,2025-10,text,0,,
+leadership_kpis,value,24,0,24,208408.19,numeric,0,-1455960.02,9591724.35
+leadership_kpis,source,24,0,2,Wealth dashboard,text,0,,
+leadership_kpis,comment,24,11,2,Best quarter ever!,text,0,,
+month_end_holdings,as_of_date,605,0,4,2025-12-31,date,0,2025-12-31 00:00:00,2026-03-31 00:00:00
+month_end_holdings,account_number,605,0,116,NB-7460-TF,text,0,,
+month_end_holdings,symbol,605,0,6,NBGL,text,0,,
+month_end_holdings,quantity,605,0,605,2240.1092,numeric,0,1.3676,15401.1653
+month_end_holdings,price,605,0,24,28.30,numeric,0,10.08,419.3
+month_end_holdings,currency,605,0,2,CAD,text,0,,
+month_end_holdings,market_value,605,0,601,63395.09,numeric,0,42.0,1370095.41
+transactions,txn_id,622,0,599,T441683,text,0,,
+transactions,account_number,622,0,127,NB-6550-TF,text,0,,
+transactions,txn_type,622,0,8,DEP,text,0,,
+transactions,txn_ts,622,0,506,2025-10-01T03:05:00Z,date,0,2025-10-01 03:05:00+00:00,2026-04-01 01:30:00+00:00
+transactions,amount,622,0,559,4000.00,numeric,0,-19073.92,302379.18
+transactions,currency,622,0,2,CAD,text,0,,
+transactions,description,622,0,48,PAD deposit,text,0,,
+transactions,related_txn_id,622,598,24,T439421,text,0,,
+transactions,batch_id,622,0,170,B20251001-01,text,0,,
+transactions,loaded_at,622,0,324,2025-10-02T04:50:00Z,date,0,2025-10-02 04:50:00+00:00,2026-04-02 03:50:00+00:00

@@ -1,0 +1,113 @@
+client_id,full_name,email,address_line1,postal_code,province_state,country,signup_date,service_tier,referral_code
+CL-10000,Hana Wilson,hana.wilson383@gmail.com,719 Beacon St,V6B 2K4,BC,CA,2022-02-07,Advisor-led,
+CL-10003,Wei Kim,wei.kim732@gmail.com,863 Queen St E,L5B 9N7,ON,CA,2021-12-18,Advisor-led,
+CL-10004,Fatima Rossi,fatima.rossi654@proton.me,970 Oak Crescent,V6B 2L6,BC,CA,2023-05-11,Advisor-led,
+CL-10006,Linh Leblanc,linh.leblanc362@gmail.com,31 Rue Saint-Jean,M5V 8M2,ON,CA,2024-12-27,Advisor-led,
+CL-10007,Isabelle Smith,isabelle.smith35@outlook.com,626 Rue Saint-Jean,33131,FL,US,2022-08-09,Advisor-led,
+CL-10011,Isabelle Clarke,isabelle.clarke879@icloud.com,554 Spring Garden Rd,M5V 7T5,ON,CA,2020-02-26,Advisor-led,
+CL-10014,Ethan MacDonald,ethan.patel166@gmail.com,314 Oak Crescent,L5B 6G8,ON,CA,2024-03-08,Self-directed,
+CL-10015,Ethan O'Brien,ethan.obrien950@yahoo.ca,89 Bay St,H3B 8K9,QC,CA,2023-06-03,Advisor-led,
+CL-10016,Sarah Okafor,sarah.singh196@proton.me,62 Pine St,L5B 2C9,ON,CA,2022-07-05,Advisor-led,
+CL-10017,Ananya Leblanc,ananya.leblanc29@icloud.com,417 Rue Saint-Jean,B3J 1J8,NS,CA,2025-03-01,Advisor-led,
+CL-10018,Tariq Murphy,tariq.novak514@proton.me,8 Bay St,L5B 5A1,ON,CA,2025-02-14,Self-directed,
+CL-10019,Marc Novak,marc.novak940@yahoo.ca,237 Oak Crescent,V6B 7B3,BC,CA,2018-01-13,Advisor-led,
+CL-10021,Thomas Fraser,thomas.fraser578@outlook.com,675 Rue Saint-Jean,K1P 8B8,ON,CA,2019-11-09,Advisor-led,
+CL-10022,Liam Wilson,liam.wilson246@yahoo.ca,923 Beacon St,B3J 4J6,NS,CA,2021-09-26,Advisor-led,
+CL-10026,Hélène Murphy,helene.murphy100@outlook.com,619 Beacon St,T2P 9J7,AB,CA,2018-04-23,Advisor-led,
+CL-10027,Hana Martin,hana.martin97@outlook.com,817 Granville St,33131,FL,US,2021-01-09,Advisor-led,
+CL-10028,Kofi Murphy,kofi.murphy664@proton.me,139 King St W,T2P 3G4,AB,CA,2025-02-12,Advisor-led,
+CL-10029,Isabelle MacDonald,isabelle.macdonald533@outlook.com,903 King St W,M5V 1H7,ON,CA,2022-04-18,Advisor-led,
+CL-10030,Camille Mensah,camille.mensah978@proton.me,660 King St W,M5V 7X5,ON,CA,2022-10-05,Advisor-led,
+CL-10031,Victor Ahmed,victor.ahmed902@icloud.com,891 Elm St,G1R 5X5,QC,CA,2023-11-09,Advisor-led,
+CL-10032,Hana Lee,hana.lee474@yahoo.ca,487 Pine St,G1R 4N2,QC,CA,2020-04-18,Advisor-led,
+CL-10033,Camille MacDonald,camille.macdonald594@outlook.com,314 Oak Crescent,L5B 6G8,ON,CA,2023-07-09,Self-directed,
+CL-10035,Lucas Okafor,lucas.martin520@yahoo.ca,496 Pine St,B3J 7L9,NS,CA,2020-05-02,Self-directed,
+CL-10036,Mei Smith,mei.murphy90@gmail.com,654 Bay St,H3B 5N1,QC,CA,2018-09-02,Self-directed,
+CL-10037,Samuel MacDonald,samuel.macdonald843@gmail.com,389 Rue Saint-Jean,02108,MA,US,2018-02-22,Self-directed,
+CL-10038,Lucas Côté,lucas.cote596@yahoo.ca,750 King St W,05401,VT,US,2021-04-23,Self-directed,
+CL-10042,Aisha Haddad,aisha.haddad794@icloud.com,546 Rue Sainte-Catherine,V6B 4S6,BC,CA,2022-06-17,Self-directed,
+CL-10048,Noah Nguyễn,noah.nguyen627@proton.me,841 Main St,T2P 7G3,AB,CA,2021-01-24,Advisor-led,
+CL-10051,Lena Nguyễn,lena.nguyen914@yahoo.ca,705 King St W,V6B 6B8,BC,CA,2019-09-09,Self-directed,
+CL-10052,Mei Okafor,mei.okafor983@gmail.com,62 Pine St,L5B 2C9,ON,CA,2024-12-03,Advisor-led,
+CL-10053,Nadia Nguyễn,nadia.nguyen758@yahoo.ca,903 Pine St,L5B 4E2,ON,CA,2024-04-17,Self-directed,
+CL-10054,Hiroshi Bouchard,hiroshi.bouchard744@icloud.com,863 Rue Saint-Jean,G1R 1Y9,QC,CA,2018-06-19,Advisor-led,
+CL-10056,José Okafor,jose.okafor746@gmail.com,496 Pine St,B3J 7L9,NS,CA,2025-02-12,Self-directed,
+CL-10058,Aisha Novak,aisha.novak282@icloud.com,449 Granville St,L5B 1G7,ON,CA,2025-02-22,Self-directed,
+CL-10059,Maya Novak,maya.garcia37@gmail.com,237 Oak Crescent,V6B 7B3,BC,CA,2021-06-17,Advisor-led,
+CL-10062,Lucas García,lucas.garcia158@icloud.com,16 Maple Ave,V6B 9V6,BC,CA,2021-09-15,Advisor-led,
+CL-10065,Grace Ahmed,grace.ahmed499@yahoo.ca,990 Queen St E,T2P 4T9,AB,CA,2025-10-13,Self-directed,
+CL-10066,Amelia Gagnon,amelia.gagnon408@proton.me,77 Oak Crescent,V6B 9S1,BC,CA,2025-10-20,Self-directed,FRIEND-3375
+CL-10067,Sarah Smith,sarah.smith242@gmail.com,771 Rue Saint-Jean,L5B 4G5,ON,CA,2025-10-03,Self-directed,
+CL-10068,Mei Johansson,mei.johansson681@icloud.com,851 Rue Saint-Jean,98101,WA,US,2018-05-10,Advisor-led,
+CL-10069,Nadia Kowalski,nadia.kowalski626@icloud.com,200 Spring Garden Rd,B3J 4K3,NS,CA,2025-10-15,Self-directed,FRIEND-6988
+CL-10073,Raj Johansson,raj.johansson318@proton.me,789 Rue Sainte-Catherine,05401,VT,US,2019-05-05,Advisor-led,
+CL-10074,Victor Campbell,victor.campbell804@yahoo.ca,1 Beacon St,G1R 5M7,QC,CA,2025-03-28,Self-directed,
+CL-10075,Hiroshi MacDonald,hiroshi.macdonald760@proton.me,177 King St W,L5B 5E2,ON,CA,2025-03-09,Advisor-led,
+CL-10076,Emma Tremblay,emma.tremblay514@gmail.com,435 Pine St,B3J 8B5,NS,CA,2025-12-30,Self-directed,
+CL-10079,Ethan O'Brien,ethan.obrien388@proton.me,729 Rue Saint-Jean,H3B 5L1,QC,CA,2026-01-19,Self-directed,PODCAST25
+CL-10080,Hélène Kim,helene.kim307@yahoo.ca,803 King St W,G1R 6B6,QC,CA,2026-01-01,Advisor-led,
+CL-10081,Tariq Mensah,tariq.mensah449@icloud.com,975 Maple Ave,B3J 1M5,NS,CA,2026-01-05,Self-directed,RRSP2026
+CL-10082,Kwame Ahmed,kwame.ahmed666@icloud.com,609 Maple Ave,H3B 6C7,QC,CA,2026-01-23,Self-directed,
+CL-10083,Olivia O'Brien,olivia.obrien227@icloud.com,152 Oak Crescent,L5B 2G6,ON,CA,2024-05-22,Self-directed,
+CL-10084,Rohan Campbell,rohan.campbell45@proton.me,62 Oak Crescent,V6B 8L6,BC,CA,2019-01-12,Self-directed,
+CL-10085,Leah Lee,leah.lee548@icloud.com,154 Maple Ave,98101,WA,US,2026-02-26,Self-directed,PODCAST25
+CL-10086,Arjun Campbell,arjun.campbell762@proton.me,374 Pine St,10005,NY,US,2026-02-20,Self-directed,FRIEND-5824
+CL-10088,Zoë Novak,zoe.novak141@gmail.com,352 Main St,H3B 4T8,QC,CA,2022-11-14,Advisor-led,
+CL-10089,Olivia Wilson,olivia.wilson626@proton.me,539 Rue Saint-Jean,05401,VT,US,2026-02-15,Advisor-led,RRSP2026
+CL-10090,Ethan Mensah,ethan.mensah466@proton.me,654 Spring Garden Rd,B3J 5L1,NS,CA,2019-12-07,Self-directed,
+CL-10091,Leah Nguyễn,leah.nguyen81@proton.me,58 Rue Saint-Jean,B3J 4E1,NS,CA,2020-07-28,Self-directed,
+CL-10092,Samuel Wang,samuel.wang817@proton.me,120 Spring Garden Rd,L5B 3H6,ON,CA,2022-04-21,Self-directed,
+CL-10093,Samuel Okafor,samuel.okafor959@gmail.com,405 Maple Ave,10005,NY,US,2026-02-15,Self-directed,FRIEND-8839
+CL-10094,Maya Clarke,maya.clarke530@yahoo.ca,634 Elm St,02108,MA,US,2026-03-17,Self-directed,
+CL-10095,Noah Haddad,noah.haddad624@yahoo.ca,935 Queen St E,V6B 6B4,BC,CA,2019-08-14,Self-directed,
+CL-10096,Diego Smith,diego.smith631@icloud.com,654 Bay St,H3B 5N1,QC,CA,2020-06-06,Self-directed,
+CL-10097,Lucas Haddad,lucas.haddad96@gmail.com,598 Rue Saint-Jean,B3J 9E4,NS,CA,2026-03-29,Self-directed,
+CL-10098,Amelia Okafor,amelia.okafor104@gmail.com,330 Elm St,V6B 1E9,BC,CA,2025-04-14,Self-directed,
+CL-10099,Mei Novak,mei.novak290@yahoo.ca,346 Rue Saint-Jean,98101,WA,US,2026-03-12,Self-directed,
+CL-10105,Omar Wang,omar.wang655@outlook.com,562 Oak Crescent,07102,NJ,US,2019-08-12,Self-directed,
+CL-10106,Raj Chen,raj.chen134@icloud.com,874 Queen St E,T2P 9K8,AB,CA,2025-05-14,Self-directed,
+CL-10107,Thomas Ahmed,thomas.ahmed+68@gmail.com,794 Queen St E Unit 3,L5B 1A1,ON,CA,2026-02-07,Self-directed,NB-BMNH67
+CL-10108,Maya Murphy,maya.murphy+7@proton.me,794 Queen St E Unit 3,L5B 1A1,ON,CA,2026-02-09,Self-directed,NB-BMNH67
+CL-10109,Ines Murphy,ines.murphy435@yahoo.ca,850 Maple Ave,T2P 5N7,AB,CA,2023-01-24,Self-directed,
+CL-10111,Ethan Fraser,ethan.fraser+96@gmail.com,951 Rue Sainte-Catherine,M5V 1A1,ON,CA,2026-02-24,Self-directed,NB-BMNH67
+CL-10112,Mateo Chen,mateo.chen+10@outlook.com,951 Rue Sainte-Catherine,M5V 2B2,ON,CA,2026-03-08,Self-directed,NB-BMNH67
+CL-10114,Linh Dubois,linh.dubois395@yahoo.ca,283 Rue Saint-Jean,M5V 5K5,ON,CA,2019-12-15,Self-directed,
+CL-10118,Isabelle Wang,isabelle.wang97@gmail.com,447 Rue Saint-Jean,B3J 7M6,NS,CA,2021-06-27,Self-directed,
+CL-10131,Sarah Lee,sarah.lee790@icloud.com,197 Queen St E,98101,WA,US,2023-01-28,Self-directed,
+CL-10140,Marc Brown,marc.brown753@outlook.com,36 Maple Ave,M5V 8X4,ON,CA,2018-02-12,Self-directed,
+CL-10141,Yuki Clarke,yuki.clarke697@outlook.com,309 Beacon St,L5B 1K7,ON,CA,2025-11-22,Self-directed,
+CL-10142,Mei Ahmed,mei.ahmed287@yahoo.ca,796 Oak Crescent,02108,MA,US,2025-11-02,Self-directed,
+CL-10144,Hiroshi MacDonald,hiroshi.macdonald816@outlook.com,122 Elm St,H3B 5P4,QC,CA,2025-11-10,Self-directed,
+CL-10146,Emma Johansson,emma.johansson804@icloud.com,113 Rue Saint-Jean,K1P 2N6,ON,CA,2025-12-02,Advisor-led,RRSP2026
+CL-10148,Lucas Roy,lucas.roy105@yahoo.ca,37 Pine St,K1P 9N7,ON,CA,2022-06-27,Self-directed,
+CL-10154,Linh Singh,linh.singh495@outlook.com,658 Rue Sainte-Catherine,G1R 2C5,QC,CA,2026-01-16,Self-directed,
+CL-10160,Zoë Martin,zoe.martin951@proton.me,465 Rue Saint-Jean,H3B 4A1,QC,CA,2020-03-14,Self-directed,
+CL-10168,Thomas Roy,thomas.roy562@yahoo.ca,188 Spring Garden Rd,02108,MA,US,2026-02-17,Self-directed,
+CL-10170,Kofi Murphy,kofi.murphy74@yahoo.ca,8 Bay St,L5B 5A1,ON,CA,2019-11-02,Self-directed,
+CL-10179,Diego Dubois,diego.dubois486@yahoo.ca,164 Spring Garden Rd,M5V 4Y6,ON,CA,2020-03-14,Self-directed,
+CL-10181,Lucas Rossi,lucas.rossi116@gmail.com,489 Bay St,V6B 4X4,BC,CA,2021-09-02,Self-directed,
+CL-10185,Kofi Campbell,kofi.campbell479@outlook.com,304 Bay St,L5B 4N6,ON,CA,2023-06-08,Self-directed,
+CL-10187,Nadia Kowalski,nadia.kowalski410@icloud.com,117 King St W,33131,FL,US,2021-05-21,Self-directed,
+CL-10189,Kwame Côté,kwame.cote508@gmail.com,255 Pine St,G1R 4Y7,QC,CA,2022-11-04,Self-directed,
+CL-10195,Ines MacDonald,ines.macdonald337@proton.me,397 Oak Crescent,02108,MA,US,2026-03-21,Self-directed,
+CL-10197,Ines Campbell,ines.campbell+30@gmail.com,794 Queen St E,L5B 1A1,ON,CA,2026-02-23,Self-directed,NB-BMNH67
+CL-10198,Arjun Sato,arjun.sato+35@proton.me,794 Queen St E Apt 3,L5B 1A1,ON,CA,2026-03-04,Self-directed,NB-BMNH67
+CL-10202,Owen Fraser,owen.fraser+35@outlook.com,951 Rue Sainte-Catherine,M5V 1A1,ON,CA,2026-03-07,Self-directed,NB-BMNH67
+CL-10206,Sofia Clarke,sofia.clarke821@yahoo.ca,133 Rue Saint-Jean,M5V 8S9,ON,CA,2025-11-23,Self-directed,PODCAST25
+CL-10207,Kofi Murphy,kofi.murphy+34@outlook.com,794 Queen St E,L5B 1A1,ON,CA,2026-02-20,Self-directed,NB-BMNH67
+CL-10208,Isabelle Clarke,isabelle.clarke+14@yahoo.ca,951 Rue Sainte-Catherine Unit 3,M5V 1A1,ON,CA,2026-03-07,Self-directed,NB-BMNH67
+CL-10224,Mei Chen,mei.chen12@icloud.com,163 Maple Ave,B3J 9G6,NS,CA,2025-12-18,Self-directed,FRIEND-3700
+CL-10227,Hélène Patel,helene.patel748@outlook.com,588 King St W,T2P 5H2,AB,CA,2025-12-02,Self-directed,
+CL-10242,Arjun Tremblay,arjun.tremblay364@outlook.com,793 Rue Saint-Jean,V6B 4K7,BC,CA,2026-01-27,Self-directed,FRIEND-7508
+CL-10256,Aisha Haddad,aisha.haddad72@yahoo.ca,777 Rue Saint-Jean,B3J 1H5,NS,CA,2026-02-21,Self-directed,
+CL-10259,Rohan Chen,rohan.chen618@proton.me,968 Oak Crescent,T2P 8L5,AB,CA,2026-02-23,Self-directed,FRIEND-2142
+CL-10266,Diego Murphy,diego.murphy649@outlook.com,523 Rue Saint-Jean,K1P 6M3,ON,CA,2026-02-02,Self-directed,PODCAST25
+CL-10274,José Brown,jose.brown491@icloud.com,681 Beacon St,98101,WA,US,2026-03-02,Self-directed,
+CL-10282,Fatima Roy,fatima.roy946@outlook.com,165 Pine St,B3J 3H5,NS,CA,2026-03-20,Self-directed,
+CL-10286,Hélène Chen,helene.chen180@outlook.com,642 Rue Saint-Jean,H3B 3H2,QC,CA,2026-03-29,Advisor-led,FRIEND-8627
+CL-10290,Nadia Wang,nadia.wang925@yahoo.ca,319 Spring Garden Rd,B3J 5X5,NS,CA,2026-03-13,Self-directed,PODCAST25
+CL-10300,Hana MacDonald,hana.macdonald+57@yahoo.ca,794 Queen St E,L5B 2B2,ON,CA,2026-02-28,Self-directed,NB-BMNH67
+CL-10312,Sofia Wilson,sofia.wilson+53@proton.me,951 Rue Sainte-Catherine,M5V 2B2,ON,CA,2026-02-18,Self-directed,NB-BMNH67
+CL-10319,Benoît García,benoit.garcia+40@icloud.com,951 Rue Sainte-Catherine Unit 3,M5V 2B2,ON,CA,2026-02-23,Self-directed,NB-BMNH67
+CL-10322,Lena O'Brien,lena.obrien+22@gmail.com,951 Rue Sainte-Catherine Apt 3,M5V 1A1,ON,CA,2026-02-07,Self-directed,NB-BMNH67
+CL-10327,Isabelle Bouchard,isabelle.bouchard+74@proton.me,794 Queen St E,L5B 1A1,ON,CA,2026-02-22,Self-directed,NB-BMNH67

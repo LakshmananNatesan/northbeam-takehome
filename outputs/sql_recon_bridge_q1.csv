@@ -1,0 +1,10 @@
+step,description,amount,running_total,note
+0,dashboard gross,2904551.75,2904551.75,
+1,remove transfers out,-1657632.8,1246918.95,
+2,remove internal transfers,-57716.06,1189202.89,
+3,remove bonuses,-750.0,1188452.89,
+4,remove duplicates,-114855.37,1073597.52,
+5,remove test rows,-2501.01,1071096.51,
+6,convert usd to cad,107057.41,1178153.92,
+7,use toronto month,5775.56,1183929.48,our gross
+8,subtract money out,-1768621.46,-584691.98,our nna

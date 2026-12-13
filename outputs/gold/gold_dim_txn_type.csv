@@ -1,0 +1,9 @@
+txn_type,description,category,in_nna,in_gross_inflows
+DEP,client deposit,inflow,true,true
+TFI,transfer in from another firm,inflow,true,true
+WDR,client withdrawal,outflow,true,false
+TFO,transfer out to another firm,outflow,true,false
+ITR,transfer between northbeam accounts,internal,false,false
+DIV,dividend / income,income,false,false
+FEE,advisory fee,fee,false,false
+BON,referral bonus paid by northbeam,bonus,false,false

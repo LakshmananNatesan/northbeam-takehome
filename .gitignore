@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+northbeam.duckdb
+*.aux
+*.log
+*.out
+*.toc

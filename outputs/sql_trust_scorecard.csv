@@ -1,0 +1,6 @@
+metric,source,periods_compared,largest_difference,verdict,reason
+AUM,Finance,4,0.0,TRUST,matches to the cent
+Average balance per funded account,Finance,2,0.0,TRUST,matches to the cent
+Net new assets,Finance,6,0.0,TRUST,matches to the cent
+AUM,Wealth dashboard,4,3391700.35,DO NOT USE,"no fx, missed nbus split"
+Gross new money,Wealth dashboard,8,1778951.43,DO NOT USE,"counts money out as money in, no fx"

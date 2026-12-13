@@ -1,0 +1,56 @@
+table,check,rows_affected,detail,action
+fx_rates,invalid number in rate,0,,flag; exclude from reporting
+fx_rates,invalid date in rate_date,0,,flag
+fx_rates,pair other than USD/CAD,0,,not used
+fx_rates,more than one rate for a date+pair,0,0 rows with conflicting values,stop if conflicting
+fx_rates,rate not on calendar month-end,3,"2025-11-28, 2026-01-30, 2026-02-27",as-of join: latest rate on or before each date
+accounts,invalid date in open_date,0,,flag
+accounts,invalid date in close_date,0,,flag
+accounts,account without exactly one Primary holder,0,,flag; cannot attribute to one client
+accounts,joint accounts listed once per holder,4,"NB-2793-JT, NB-3546-JT, NB-7012-JT, NB-1064-JT",split into accounts + account_holders
+accounts,closed without close_date,0,,flag
+accounts,open but has close_date,0,,flag
+accounts,close_date before open_date,0,,flag
+clients,invalid date in signup_date,0,,flag
+clients,duplicate client_id,0,,flag
+clients,multiple clients at one address,26,"some are family/joint, others cluster around referral codes",flag
+clients,email '+N' alias,14,one mailbox can open many accounts,flag
+clients,referral code used by 5+ clients,19,"PODCAST25, NB-BMNH67",flag
+clients,client with no account,4,"CL-10080, CL-10099, CL-10146, CL-10259",keep; excluded from funded counts
+advisor_history,invalid date in effective_from,0,,flag
+advisor_history,invalid date in effective_to,0,,flag
+advisor_history,gap between assignments,7,"CL-10003, CL-10015, CL-10030, CL-10048, CL-10062, CL-10075, CL-10088",treat gap days as 'unassigned'
+advisor_history,overlapping assignments,0,,flag
+advisor_history,effective_to before effective_from,0,,flag
+advisor_history,client not in clients.csv,0,,flag
+month_end_holdings,invalid number in quantity,0,,flag; exclude from reporting
+month_end_holdings,invalid number in price,0,,flag; exclude from reporting
+month_end_holdings,invalid number in market_value,0,,flag; exclude from reporting
+month_end_holdings,invalid date in as_of_date,0,,flag
+month_end_holdings,duplicate account+symbol+date,0,,exclude
+month_end_holdings,negative quantity or price,0,,flag
+month_end_holdings,market_value != qty x price (> $1),0,,flag
+month_end_holdings,price jump between snapshots,13,NBUS on 2026-02-28 ratio 0.101,split or pricing error? compare quantities (see sql/04_aum.sql)
+month_end_holdings,no FX rate (or unsupported currency),0,,exclude
+month_end_holdings,account not in accounts.csv,0,,exclude
+month_end_holdings,holding after account close,0,,flag
+month_end_holdings,holding before account open,0,,flag
+transactions,invalid number in amount,0,,flag; exclude from reporting
+transactions,invalid date in txn_ts,0,,flag
+transactions,invalid date in loaded_at,0,,flag
+transactions,same txn_id loaded twice,23,B20260227-02-R1,"keep first load, exclude later copies"
+transactions,same txn_id with DIFFERENT content,0,,exclude all copies; raise with source system
+transactions,QA test records,3,"T000001, T000002, T000003",exclude
+transactions,account not in accounts.csv,1,NB-0042-NR,"exclude, raise with Ops"
+transactions,unknown txn_type,0,,exclude until meaning is confirmed
+transactions,outflow stored positive -> made negative,19,TFO,sign derived from txn_type
+transactions,inflow stored negative -> made positive,0,,sign derived from txn_type
+transactions,month differs UTC vs Toronto,5,"T441670, T441674, T441677, T441679, T441683",report on Toronto local date
+transactions,loaded after its month ended,37,a report run on day 1 misses these,re-run after loads complete
+transactions,no FX rate for txn month (or unsupported currency),0,,exclude from CAD reporting
+transactions,internal transfer without one valid counterpart,0,,flag; check if it is really external
+transactions,transaction after account close,20,"T440927, T440974, T440976, T441103, T441109, T441114, T441159, T441164, T441171, T441178, T441181, T441189, T441213, T441214, T441215 ...",flag; confirm with Ops (fees on closed accounts?)
+transactions,description matches no expected pattern,1,T439335,manual review; does not change classification
+transactions,txn_id out of sequence (possible back-dated / manual entry),4,"T441677, T441679, T441683, T441688",flag; confirm origin with Ops
+transactions,internal transfer between different clients,6,"T439651, T439652, T440238, T440245, T441534, T441541",neutral for firm NNA; counts at client/advisor level
+leadership_kpis,invalid number in value,0,,flag; exclude from reporting

@@ -1,0 +1,7 @@
+rate_date,currency_pair,rate,flags,usable,period
+2025-10-31,USD/CAD,1.3768,,True,2025-10
+2025-11-28,USD/CAD,1.3838,not_calendar_month_end;,True,2025-11
+2025-12-31,USD/CAD,1.3938,,True,2025-12
+2026-01-30,USD/CAD,1.3857,not_calendar_month_end;,True,2026-01
+2026-02-27,USD/CAD,1.3873,not_calendar_month_end;,True,2026-02
+2026-03-31,USD/CAD,1.3988,,True,2026-03

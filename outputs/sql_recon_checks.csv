@@ -1,0 +1,19 @@
+area,check_name,problems,status
+NNA,no duplicate txn ids,0,PASS
+NNA,signs are right,0,PASS
+NNA,internal transfers net to 0,0,PASS
+NNA,no missing amount or fx rate,0,PASS
+NNA,only nna types in nna,0,PASS
+NNA,all 6 months there,0,PASS
+NNA,nna matches finance,0,PASS
+NNA,q1 bridge ends at nna,0,PASS
+NNA,dashboard rule matches dashboard,0,PASS
+AUM,one row per holding,0,PASS
+AUM,usd holdings have fx rate,0,PASS
+AUM,cad holdings use rate 1,0,PASS
+AUM,no fund jumps 3x after split fix,0,PASS
+AUM,no holdings after close,0,PASS
+AUM,all 4 month-ends there,0,PASS
+AUM,aum matches finance,0,PASS
+AUM,dashboard aum reproduced,0,PASS
+AUM,aum bridge ends at aum,0,PASS
