@@ -237,7 +237,7 @@ Python (pandas, numpy) for profiling and cleaning; DuckDB SQL for metrics,
 The brief allows AI for initial coding (boilerplate, syntax). This is everywhere I used it:
 
 - **Code** (`02_clean.py`, `09_run_reconciliation.py`):Each file has an `ai use:` line at the top.
-- **Diagrams:** AI generated image for the  Infrastructure View.
+- **Diagrams:**  AI was used to illustrate the people in the Context View and generate the infrastructure illustration in the Infrastructure View. The diagrams' architecture and technical content were defined by me.
  
 
 What is mine: the analysis, the cleaning and reconciliation rules, the root cause
