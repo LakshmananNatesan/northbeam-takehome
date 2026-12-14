@@ -1,3 +1,6 @@
+# ai use: ai helped with syntax, code style only. the cleaning rules
+# (sign from type, duplicate batch, toronto month, fx at month-end, nbus split) are mine
+# and checked on the outputs.
 """
 02_clean.py - clean the raw files so they are ready for nna and aum
 
