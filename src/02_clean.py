@@ -1,4 +1,4 @@
-# ai use: ai helped with syntax, code style only. the cleaning rules
+# ai use: ai used for the syntax, code style only. the cleaning rules
 # (sign from type, duplicate batch, toronto month, fx at month-end, nbus split) are mine
 # and checked on the outputs.
 """
