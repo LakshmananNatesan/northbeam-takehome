@@ -73,6 +73,7 @@ The 9 steps every number goes through, from ingestion to next month.
 Source systems, the core engine, and who uses the results.
 ![Context View](documents/Context%20View.png)
 
+
 ### NNA and AUM Reconciliation: Infrastructure View
 The target on Databricks, and the proof of concept that runs today.
 ![Infrastructure View](documents/infrastructure%20view.png)
