@@ -65,13 +65,16 @@ The SQL files (`03`, `04`, `06`, `07` in `sql/`) are run by the scripts above, w
 **For this POC:** give it the 7 input files, run one command, and the outputs come out the other side.
 It runs locally on Python and DuckDB tables; the same layers and SQL move to Databricks without a redesign.
 
-### Process View: the 8 steps every number goes through
+### NNA and AUM Reconciliation: Process View
+The 9 steps every number goes through, from ingestion to next month.
 ![Process View](documents/process_view.png)
 
-### Context View: users, source systems and the core engine
+### NNA and AUM Reconciliation: Context View
+Source systems, the core engine, and who uses the results.
 ![Context View](documents/Context%20View.png)
 
-### Infrastructure View: what it runs on today and at scale
+### NNA and AUM Reconciliation: Infrastructure View
+The target on Databricks, and the proof of concept that runs today.
 ![Infrastructure View](documents/infrastructure%20view.png)
 
 ### Where each process step lives in the code
