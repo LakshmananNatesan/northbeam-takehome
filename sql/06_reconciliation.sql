@@ -1,3 +1,5 @@
+-- ai use: ai used for formatting the longer version of the code.
+
 -- reconciliation between our numbers and finance/dashboard
 
 -- 1. does our nna match finance, one row per month
