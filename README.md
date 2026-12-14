@@ -67,7 +67,7 @@ It runs locally on Python and DuckDB tables; the same layers and SQL move to Dat
 
 ### NNA and AUM Reconciliation: Process View
 The 9 steps every number goes through, from ingestion to next month.
-![Process View](documents/process_view.png)
+![Process View](documents/final_process_view.png)
 
 ### NNA and AUM Reconciliation: Context View
 Source systems, the core engine, and who uses the results.
@@ -76,7 +76,7 @@ Source systems, the core engine, and who uses the results.
 
 ### NNA and AUM Reconciliation: Infrastructure View
 The target on Databricks, and the proof of concept that runs today.
-![Infrastructure View](documents/infrastructure%20view.png)
+![Infrastructure View](documents/final_infrastructure_view.png)
 
 ### Where each process step lives in the code
 
