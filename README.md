@@ -225,9 +225,23 @@ Details are in section 6–7 of the report.
 - **Households:** group shared addresses and joint accounts for concentration and referral analysis.
 - **Engineering:** unit tests for every rule, and the Power BI report built on gold.
 
+
+
 ---
 
 ## Tools
 Python (pandas, numpy) for profiling and cleaning; DuckDB SQL for metrics,
+
+## AI usage
+
+The brief allows AI for initial coding (boilerplate, syntax). This is everywhere I used it:
+
+- **Code** (`02_clean.py`, `09_run_reconciliation.py`):Each file has an `ai use:` line at the top.
+- **Diagrams:** AI generated image for the  Infrastructure View.
+ 
+
+What is mine: the analysis, the cleaning and reconciliation rules, the root cause
+(Advisor A and Harbourline), the gold model and every number. I checked every figure
+against the pipeline outputs.
 reconciliation and the gold layer. SQL was chosen for the metric logic because it ports directly to
 Databricks SQL.
